@@ -1,1 +1,1 @@
-Welcome to the 6_Communication wiki!
+# Welcome to the 6_Communication wiki!
